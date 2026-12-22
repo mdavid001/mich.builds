@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Michelle David</title><meta name="robots" content="noindex">
+<!-- Old project links land here and go on to the new pages -->
+<script>
+const id = new URLSearchParams(location.search).get("id");
+const pages = { "victoria-simon": "victoria", sante: "sante", p2p: "p2p", tonative: "tonative" };
+location.replace("./#" + (pages[id] || "work"));
+</script></head><body><p><a href="./#work">See my work</a></p></body></html>

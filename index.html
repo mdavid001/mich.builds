@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michelle David, websites and portfolios</title>
+<meta name="claude:search" content="A portfolio website for Michelle David, who designs and builds websites, web apps and portfolio sites in Lagos. Visitors see two finished websites in browser windows, try a small booking demo, open a page for each project, play a Sudoku game and write a WhatsApp message with a short form. Heavy rounded type on cobalt blue and white.">
+<meta name="description" content="Michelle David builds websites and web apps for small businesses, and portfolio sites for people who want clients to find their work. Based in Lagos.">
+<meta name="theme-color" content="#1b34d6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Michelle David builds websites and portfolios">
+<meta property="og:description" content="Websites and web apps for small businesses, and portfolio sites for people. Based in Lagos.">
+<meta property="og:image" content="https://michelledavid.vercel.app/img/share.png">
+<meta property="og:url" content="https://michelledavid.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- Figtree is the lettering in the mich.builds logo, so the site and the Instagram page speak in one voice -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="blue top">
+  <header class="wrap masthead">
+    <a class="brand" href="#top"><img src="img/mark.svg" alt="" width="692" height="384"><span>Michelle David</span></a>
+    <nav aria-label="Main">
+      <a href="#services">What I make</a>
+      <a href="#work">My work</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+</div>
+
+<main id="main" tabindex="-1">
+<div id="top">
+  <!-- Opening -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <h1 id="hero-title">I build websites for businesses and portfolios for people.</h1>
+      <div class="intro">
+        <p>I can also build you a web app that takes orders, handles bookings or keeps records. I’m in Lagos, and you can reach me on WhatsApp.</p>
+        <div class="actions">
+          <a class="btn invert js-wa" href="https://wa.me/2348060849835" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn ghost" href="#work">See my work</a>
+        </div>
+      </div>
+      <figure class="two">
+        <a class="window" href="#victoria"><img src="img/victoria-home.webp" alt="Victoria Simon’s portfolio, opening with the line: Emails that turn customers into repeat buyers, with a crossed box where her photo goes" width="1264" height="585"></a>
+        <a class="window" href="#tonative"><img src="img/tonative.webp" alt="Tonative home page with the headline African Context Intelligence" width="1264" height="584"></a>
+        <figcaption>Victoria Simon’s portfolio, which I designed and built, and the Tonative website, which I upgraded.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="wrap space" id="services" aria-labelledby="services-title">
+    <h2 id="services-title">What I can make for you</h2>
+
+    <div class="service">
+      <div>
+        <h3>If you run a business</h3>
+        <p>Customers can find you, see your prices and order without a long back and forth. You can start with a simple website and add the rest later:</p>
+        <ul>
+          <li>A website with your services, prices, location and photos</li>
+          <li>Online ordering or booking that sends you the details</li>
+          <li>A private app for your customers, requests and payments</li>
+        </ul>
+        <a class="btn js-pick" data-kind="a website for my business" href="#contact">Plan my business site</a>
+      </div>
+      <form class="window demo" id="demo">
+        <div class="pad">
+          <p class="shop">Book at Tola’s Salon</p>
+          <fieldset><legend>Style</legend><div class="opts">
+            <label><input type="radio" name="style" value="Knotless braids" checked><span>Knotless braids</span></label>
+            <label><input type="radio" name="style" value="Cornrows"><span>Cornrows</span></label>
+            <label><input type="radio" name="style" value="Wash and set"><span>Wash and set</span></label>
+          </div></fieldset>
+          <fieldset><legend>Saturday</legend><div class="opts">
+            <label><input type="radio" name="time" value="10 am"><span>10 am</span></label>
+            <label><input type="radio" name="time" value="1 pm" checked><span>1 pm</span></label>
+            <label><input type="radio" name="time" value="4 pm"><span>4 pm</span></label>
+          </div></fieldset>
+          <p class="gets" aria-live="polite">Tola receives: <strong id="gets">Knotless braids, Saturday at 1 pm</strong></p>
+          <p class="note">Tap to try it. The salon is made up.</p>
+        </div>
+      </form>
+    </div>
+
+    <div class="service flip">
+      <div>
+        <h3>If you need a portfolio</h3>
+        <p>Send clients one link instead of a Canva file, a CV and a folder of screenshots. Yours can have:</p>
+        <ul>
+          <li>Your best work, with what the job was and what you did</li>
+          <li>Testimonials, certificates and a CV people can read on the page</li>
+          <li>A contact form that sends messages to your email</li>
+        </ul>
+        <a class="btn js-pick" data-kind="a portfolio site" href="#contact">Plan my portfolio</a>
+      </div>
+      <figure><div class="window"><img src="img/victoria-work.webp" alt="Email samples on Victoria’s site" width="1260" height="579" loading="lazy"></div><figcaption>Work samples on the portfolio I made for Victoria Simon.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="pale space" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 id="work-title">My work</h2>
+      <!-- To add a project, see HOW-TO-ADD-A-PROJECT.md -->
+      <div class="works">
+        <article>
+          <div class="window"><img src="img/victoria-home.webp" alt="Victoria Simon’s portfolio, opening with the line: Emails that turn customers into repeat buyers, with a crossed box where her photo goes" width="1264" height="585" loading="lazy"></div>
+          <h3>Victoria’s email marketing portfolio</h3>
+          <p>Her work was in a Canva file, with her CV, certificates and testimonials kept separately. Now beauty and e-commerce brands can see it all on one site and write to her.</p>
+          <a href="#victoria">Read about Victoria’s site</a>
+        </article>
+        <article>
+          <div class="window"><img src="img/sante.webp" alt="A list of lab test requests showing the customer, test, amount in naira and whether each is paid" width="1280" height="667" loading="lazy"></div>
+          <h3>Sante Diagnostics</h3>
+          <p>A lab system where customers request tests and staff see who has paid. I built it as a university project.</p>
+          <a href="#sante">Read about the lab system</a>
+        </article>
+        <article>
+          <div class="window"><img src="img/p2p.webp" alt="Student dashboard with resources, a calendar and reminders" width="1585" height="734" loading="lazy"></div>
+          <h3>P2P Tutorials</h3>
+          <p>Students at my university sign up to get help or to give it, then manage everything from a dashboard. I’m building the screens now.</p>
+          <a href="#p2p">Read about P2P Tutorials</a>
+        </article>
+        <article>
+          <div class="window"><img src="img/tonative.webp" alt="Tonative home page with the headline African Context Intelligence" width="1264" height="584" loading="lazy"></div>
+          <h3>Tonative</h3>
+          <p>I upgraded this language data company’s website while I worked there in 2026, and built the screens for a translation dashboard.</p>
+          <a href="#tonative">Read about Tonative</a>
+        </article>
+        <article class="game">
+          <div class="window"><img src="img/sudoku.webp" alt="A Sudoku board with a number pad under it" width="760" height="947" loading="lazy"></div>
+          <div>
+            <h3>And a Sudoku game, for fun</h3>
+            <p>It has three levels and pencil notes, and each row lights up when you finish it.</p>
+            <a href="#sudoku">Play a round</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="wrap space" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li><h3>You message me</h3><p>Tell me what you do and what you need. A voice note is fine.</p></li>
+      <li><h3>We agree the plan and price</h3><p>You know what you’re getting, what it costs and when it’s due before I start.</p></li>
+      <li><h3>I build, you check</h3><p>You see it on your own phone and tell me what to change.</p></li>
+      <li><h3>It goes live</h3><p>I put it online and send you the link to share.</p></li>
+    </ol>
+  </section>
+
+  <!-- About -->
+  <section class="wrap about" id="about" aria-labelledby="about-title">
+    <img src="img/michelle.webp" alt="Michelle David" width="510" height="680" loading="lazy">
+    <div>
+      <h2 id="about-title">Hello, I’m Michelle</h2>
+      <p class="big">I’ve worked with small businesses as a freelance designer since 2024, and I’m finishing a computer science degree at Pan‑Atlantic University.</p>
+      <p>You deal with me from the first message to the day your site goes live. I design the parts people look at and build the parts they don’t see.</p>
+      <p>Hiring for a job? <a class="tap" href="#cv">See my experience and skills</a></p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="blue space" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact">
+      <div>
+        <h2 id="contact-title">Tell me what you need</h2>
+        <p>Fill this in and it writes the WhatsApp message for you. You can change it before you send.</p>
+        <p class="direct">Or reach me directly:<br>
+          <a class="tap js-wa" href="https://wa.me/2348060849835" target="_blank" rel="noopener">0806 084 9835</a><br>
+          <a class="tap" href="mailto:adaezedavid76@gmail.com">adaezedavid76@gmail.com</a></p>
+      </div>
+      <form class="window" id="brief">
+        <div class="pad">
+          <fieldset><legend>I need</legend><div class="opts">
+            <label><input type="radio" name="kind" value="a website for my business" checked><span>A business website</span></label>
+            <label><input type="radio" name="kind" value="online ordering or booking"><span>Ordering or booking</span></label>
+            <label><input type="radio" name="kind" value="a system for my records"><span>A records system</span></label>
+            <label><input type="radio" name="kind" value="a portfolio site"><span>A portfolio site</span></label>
+            <label><input type="radio" name="kind" value="help working out what I need"><span>Not sure yet</span></label>
+          </div></fieldset>
+          <label class="lab" for="who">Your name</label>
+          <input id="who" name="who" type="text" autocomplete="name">
+          <label class="lab" for="what">What you do</label>
+          <input id="what" name="what" type="text" aria-describedby="what-hint">
+          <p class="note" id="what-hint">For example: I sell cakes</p>
+          <p class="gets" id="preview" aria-live="polite"></p>
+          <a class="btn main" id="send" href="https://wa.me/2348060849835" target="_blank" rel="noopener">Open in WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- Project page: Victoria’s email marketing portfolio -->
+<article class="view" id="victoria" aria-labelledby="victoria-title" hidden>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <a class="tap back" href="#work">Back to all my work</a>
+        <h1 id="victoria-title" tabindex="-1">Victoria’s email marketing portfolio</h1>
+      </div>
+      <div class="intro">
+        <p>One website where beauty and e-commerce brands can see Adaeze Victoria Simon’s work, read what she offers and write to her.</p>
+      </div>
+      <figure><div class="window"><img src="img/victoria-home.webp" alt="Victoria Simon’s portfolio, opening with the line: Emails that turn customers into repeat buyers, with a crossed box where her photo goes" width="1264" height="585"></div></figure>
+    </div>
+  </div>
+  <div class="wrap space story">
+    <div class="tell">
+      <div>
+        <h2>What she needed</h2>
+        <p>Victoria’s work was in a Canva portfolio, with her CV, certificates and testimonials kept separately. She needed one site of her own to send to clients.</p>
+        <h2>What I built</h2>
+        <ul>
+          <li>Her services, featured work and a frequently asked questions section</li>
+          <li>Work samples that open up, each with its story and a link to see more</li>
+          <li>Testimonials, and certificates that open full size</li>
+          <li>A CV people can read before they download it</li>
+          <li>A contact form that sends messages to her email</li>
+        </ul>
+        <p>Her email samples were very long screenshots, so I cropped each one to fit the page. The colours follow her own brand: forest green, blush pink, cream and gold.</p>
+      </div>
+      <dl>
+          <div><dt>My part</dt><dd>Design and build</dd></div>
+          <div><dt>Built with</dt><dd>React and Next.js</dd></div>
+          <div><dt>Where it is now</dt><dd>Finished, and waiting for its own web address</dd></div>
+      </dl>
+    </div>
+    <div class="shots">
+        <figure><div class="window"><img src="img/victoria-work.webp" alt="Email samples on Victoria’s site" width="1260" height="579" loading="lazy"></div><figcaption>Clients can open each sample to read the story behind it</figcaption></figure>
+    </div>
+  </div>
+  <div class="pale">
+    <div class="wrap next">
+      <h2>Want something like this?</h2>
+      <a class="btn main js-pick" data-kind="a portfolio site" href="#contact">Plan my portfolio</a>
+      <a class="tap" href="#sante">Next project: Sante Diagnostics</a>
+    </div>
+  </div>
+</article>
+
+<!-- Project page: Sante Diagnostics -->
+<article class="view" id="sante" aria-labelledby="sante-title" hidden>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <a class="tap back" href="#work">Back to all my work</a>
+        <h1 id="sante-title" tabindex="-1">Sante Diagnostics</h1>
+      </div>
+      <div class="intro">
+        <p>A lab system where customers request tests, staff work through the queue and the owner sees who has paid.</p>
+      </div>
+      <figure><div class="window"><img src="img/sante.webp" alt="A list of lab test requests showing the customer, test, amount in naira and whether each is paid" width="1280" height="667" loading="lazy"></div></figure>
+    </div>
+  </div>
+  <div class="wrap space story">
+    <div class="tell">
+      <div>
+        <h2>The problem</h2>
+        <p>A diagnostics lab has to keep track of who asked for which test, whether it’s paid for, and what it offers. This puts it all in one app. The same idea works for any business that takes requests and payments.</p>
+        <h2>What I built</h2>
+        <ul>
+          <li>Separate views for the owner, lab staff and customers</li>
+          <li>A queue of requests, with a button to confirm each payment</li>
+          <li>A test list where the owner sets names, prices and waiting times</li>
+          <li>Staff accounts that can be switched off, with a new password required at first sign-in</li>
+        </ul>
+        <p>The app keeps responding while it loads records, so staff aren’t left looking at a frozen screen.</p>
+      </div>
+      <dl>
+          <div><dt>My part</dt><dd>Developer</dd></div>
+          <div><dt>Built with</dt><dd>Java, JavaFX and PostgreSQL</dd></div>
+          <div><dt>Where it is now</dt><dd>A finished university project, with sample data in these pictures</dd></div>
+      </dl>
+    </div>
+    <div class="shots">
+        <figure><div class="window"><img src="img/sante-customer.webp" alt="Customer dashboard with tests, results and payment status" width="1280" height="650" loading="lazy"></div><figcaption>What a customer sees</figcaption></figure>
+        <figure><div class="window"><img src="img/sante-tests.webp" alt="Test list with prices and turnaround times" width="1280" height="657" loading="lazy"></div><figcaption>Where the owner sets tests and prices</figcaption></figure>
+    </div>
+  </div>
+  <div class="pale">
+    <div class="wrap next">
+      <h2>Want something like this?</h2>
+      <a class="btn main js-pick" data-kind="a system for my records" href="#contact">Plan my system</a>
+      <a class="tap" href="#p2p">Next project: P2P Tutorials</a>
+    </div>
+  </div>
+</article>
+
+<!-- Project page: P2P Tutorials -->
+<article class="view" id="p2p" aria-labelledby="p2p-title" hidden>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <a class="tap back" href="#work">Back to all my work</a>
+        <h1 id="p2p-title" tabindex="-1">P2P Tutorials</h1>
+      </div>
+      <div class="intro">
+        <p>A place for students at my university to get help from other students, or to give it.</p>
+      </div>
+      <figure><div class="window"><img src="img/p2p.webp" alt="Student dashboard with resources, a calendar and reminders" width="1585" height="734" loading="lazy"></div></figure>
+    </div>
+  </div>
+  <div class="wrap space story">
+    <div class="tell">
+      <div>
+        <h2>The problem</h2>
+        <p>Students who want help from their peers have no single place to find a tutor or to offer their time. P2P Tutorials brings both sides together.</p>
+        <h2>What I built</h2>
+        <ul>
+          <li>Sign-up for tutors and for students who want help</li>
+          <li>A dashboard with resources, a calendar and reminders</li>
+          <li>A frequently asked questions page</li>
+        </ul>
+        <p>I’m working from someone else’s designs, so I check the gaps with the designer before I build them.</p>
+      </div>
+      <dl>
+          <div><dt>My part</dt><dd>Building the screens</dd></div>
+          <div><dt>Built with</dt><dd>React and TypeScript, from Figma designs</dd></div>
+          <div><dt>Where it is now</dt><dd>In progress</dd></div>
+      </dl>
+    </div>
+    <div class="shots">
+        <figure><div class="window"><img src="img/p2p-faq.webp" alt="Frequently asked questions page" width="1575" height="723" loading="lazy"></div><figcaption>Answers before anyone has to ask</figcaption></figure>
+        <figure><div class="window"><img src="img/p2p-about.webp" alt="About page with an illustration of two students" width="1576" height="705" loading="lazy"></div><figcaption>The About page</figcaption></figure>
+    </div>
+  </div>
+  <div class="pale">
+    <div class="wrap next">
+      <h2>Want something like this?</h2>
+      <a class="btn main js-pick" data-kind="help working out what I need" href="#contact">Tell me your idea</a>
+      <a class="tap" href="#tonative">Next project: Tonative</a>
+    </div>
+  </div>
+</article>
+
+<!-- Project page: Tonative -->
+<article class="view" id="tonative" aria-labelledby="tonative-title" hidden>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <a class="tap back" href="#work">Back to all my work</a>
+        <h1 id="tonative-title" tabindex="-1">Tonative</h1>
+      </div>
+      <div class="intro">
+        <p>Tonative builds language data for African AI. I upgraded the company website and built the screens for a translation dashboard.</p>
+        <div class="actions"><a class="btn invert" href="https://www.tonative.org" target="_blank" rel="noopener">Visit the website</a></div>
+      </div>
+      <figure><div class="window"><img src="img/tonative.webp" alt="Tonative home page with the headline African Context Intelligence" width="1264" height="584" loading="lazy"></div></figure>
+    </div>
+  </div>
+  <div class="wrap space story">
+    <div class="tell">
+      <div>
+        <h2>What they needed</h2>
+        <p>The website needed an upgrade. The team also wanted one place to start a translation, see how far it has got and download the result.</p>
+        <h2>What I built</h2>
+        <ul>
+          <li>The upgraded company website, which is live</li>
+          <li>Dashboard screens to upload a file and choose the translation settings</li>
+          <li>A status view, a preview of the results and a history of past jobs</li>
+        </ul>
+        <p>The dashboard had to work with a system the team had already built, so I fitted the screens around it.</p>
+      </div>
+      <dl>
+          <div><dt>My part</dt><dd>AI Engineer, working on what people see</dd></div>
+          <div><dt>Built with</dt><dd>Next.js, React, TypeScript and Tailwind CSS</dd></div>
+          <div><dt>When</dt><dd>April to July 2026</dd></div>
+          <div><dt>Where it is now</dt><dd>The website is live. The dashboard isn’t public.</dd></div>
+      </dl>
+    </div>
+    <div class="shots">
+        <figure><div class="window"><img src="img/tonative-mission.webp" alt="Mission section with counts of members, languages and domains" width="1264" height="583" loading="lazy"></div><figcaption>The mission section</figcaption></figure>
+        <figure><div class="window"><img src="img/tonative-form.webp" alt="Contact form asking what the visitor is interested in" width="888" height="501" loading="lazy"></div><figcaption>The contact form</figcaption></figure>
+    </div>
+  </div>
+  <div class="pale">
+    <div class="wrap next">
+      <h2>Want something like this?</h2>
+      <a class="btn main js-pick" data-kind="a website for my business" href="#contact">Plan my business site</a>
+      <a class="tap" href="#victoria">Next project: Victoria’s email marketing portfolio</a>
+    </div>
+  </div>
+</article>
+
+<!-- Sudoku game -->
+<article class="view" id="sudoku" aria-labelledby="sudoku-title" hidden>
+  <div class="wrap game-page">
+    <div>
+      <a class="tap back" href="#work">Back to all my work</a>
+      <h1 id="sudoku-title" tabindex="-1">Sudoku</h1>
+      <p>Pick a square, then a number. On a keyboard, use 1 to 9, the arrow keys, Backspace, and N for notes.</p>
+      <div class="bar">
+        <label for="diff">Level</label>
+        <select id="diff"><option value="36">Easy</option><option value="46" selected>Medium</option><option value="52">Hard</option></select>
+        <button class="btn" id="notes" type="button" aria-pressed="false">Notes</button>
+        <button class="btn main" id="new" type="button">New game</button>
+      </div>
+      <p id="msg" role="status"></p>
+    </div>
+    <div class="play"><div id="board" role="group" aria-label="Sudoku board"></div><div id="pad" role="group" aria-label="Numbers"></div></div>
+  </div>
+</article>
+
+<!-- Experience and skills -->
+<article class="view" id="cv" aria-labelledby="cv-title" hidden>
+  <div class="blue"><div class="wrap cv-head">
+    <a class="tap back" href="#about">Back</a>
+    <h1 id="cv-title" tabindex="-1">My experience and skills</h1>
+    <div class="actions"><a class="btn invert" href="https://michelledavid.vercel.app/assets/cv/Michelle_David_CV.pdf" target="_blank" rel="noopener">Open my CV (PDF)</a></div>
+  </div></div>
+  <div class="wrap space cv">
+    <section><h2>Work</h2><dl>
+      <div><dt>AI Engineer, Tonative</dt><dd>April to July 2026. I upgraded the company website and built the screens of an AI translation dashboard.</dd></div>
+      <div><dt>IT Support Intern, DHL International</dt><dd>July to September 2025. I fixed hardware, software and network problems, set up computers for new staff and managed support tickets.</dd></div>
+      <div><dt>Freelance designer and developer</dt><dd>2024 to now. I design and build for small businesses.</dd></div>
+      <div><dt>Programming Intern, Africa Fintech Foundry</dt><dd>July to September 2024. I built and presented projects in Java with a hackathon team.</dd></div>
+    </dl></section>
+    <section><h2>Education and leadership</h2><dl>
+      <div><dt>BSc Computer Science, Pan‑Atlantic University</dt><dd>2023 to 2027</dd></div>
+      <div><dt>Virtual Assistant Program, Vsavvy Academy</dt><dd>Certificate, May 2026</dd></div>
+      <div><dt>Chapter President, Junior Achievement Nigeria</dt><dd>October 2022 to October 2023. I led more than 20 students running workshops on business and money.</dd></div>
+    </dl></section>
+    <section><h2>Skills</h2><dl>
+      <div><dt>Websites and apps</dt><dd>React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Redux Toolkit</dd></div>
+      <div><dt>Programming</dt><dd>Java, JavaFX, Python, Streamlit, C++</dd></div>
+      <div><dt>Data</dt><dd>PostgreSQL, MySQL, pandas</dd></div>
+      <div><dt>Tools</dt><dd>Figma, Git, ServiceNow, Cisco Packet Tracer</dd></div>
+      <div><dt>Learning now</dt><dd>Linux and DevOps</dd></div>
+    </dl></section>
+  </div>
+</article>
+</main>
+
+<footer class="wrap">
+  <img src="img/mich-builds.svg" alt="mich.builds" width="1345" height="220">
+  <p><span>© <span id="year">2026</span> Michelle David, Lagos</span>
+    <a class="tap" href="https://github.com/mdavid001" target="_blank" rel="noopener">GitHub</a>
+    <a class="tap" href="https://www.linkedin.com/in/michelle-david-89885725b/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="tap" href="#top">Back to top</a></p>
+</footer>
+<script src="script.js"></script>
+<script src="sudoku.js"></script>
+</body>
+</html>
